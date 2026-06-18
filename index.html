@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>FONO — La agente de voz con IA que atiende el teléfono de tu restaurante</title>
+  <meta name="description" content="FONO atiende el teléfono de tu restaurante, toma pedidos en español argentino y te los manda ordenados por WhatsApp. ¡Vos cociná, FONO atiende!">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="FONO — La agente de voz que atiende el teléfono de tu restaurante">
+  <meta property="og:description" content="Una agente de voz con inteligencia artificial que contesta llamadas, toma pedidos y los envía directo a tu cocina por WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://fonoagents.github.io">
+  
+  <!-- Favicon (Emoji de teléfono como SVG inline) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📞</text></svg>">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Script JS (con defer para no bloquear el render) -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- 1) HEADER / NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="navbar-container container">
+      <!-- Logo FONO con SVG inline -->
+      <a href="#" class="logo-link" aria-label="Inicio FONO">
+        <div class="logo">
+          <svg class="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <!-- Onda de voz de fondo -->
+            <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <!-- Teléfono auricular estilizado -->
+            <path d="M6.62 10.79C8.06 13.62 10.38 15.94 13.21 17.38L15.41 15.18C15.69 14.9 16.08 14.82 16.43 14.93C17.55 15.3 18.75 15.5 20 15.5C20.55 15.5 21 15.95 21 16.5V20C21 20.55 20.55 21 20 21C10.61 21 3 13.39 3 4C3 3.45 3.45 3 4 3H7.5C8.05 3 8.5 3.45 8.5 4C8.5 5.25 8.7 6.45 9.07 7.57C9.18 7.92 9.1 8.31 8.82 8.59L6.62 10.79Z" fill="currentColor"/>
+            <!-- Ondas sonoras activas -->
+            <path d="M15 4.5C16.8 5.4 18.2 6.8 19.1 8.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M17.5 2C19.8 3.5 21.7 5.4 23.2 7.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span class="logo-text">FONO</span>
+        </div>
+      </a>
+
+      <!-- Menú de Navegación -->
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#como-funciona" class="nav-link">Cómo funciona</a></li>
+          <li class="nav-item"><a href="#beneficios" class="nav-link">Beneficios</a></li>
+          <li class="nav-item"><a href="#contacto" class="nav-link">Contacto</a></li>
+        </ul>
+        <!-- CTA móvil dentro del menú hamburguesa -->
+        <a href="#" class="btn btn-primary btn-demo mobile-only-cta">Agendar demo</a>
+      </nav>
+
+      <!-- Botón de CTA (Desktop) -->
+      <a href="#" class="btn btn-primary btn-demo header-cta">Agendar demo</a>
+
+      <!-- Botón menú hamburguesa (Mobile) -->
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- 2) HERO SECTION -->
+    <section class="hero-section">
+      <div class="hero-container container">
+        <div class="hero-content fade-in-up">
+          <h1 class="hero-title">FONO atiende el teléfono de tu restaurante.<br><span class="hero-accent">Vos cociná.</span></h1>
+          <p class="hero-subtitle">
+            Una agente de voz con IA contesta cada llamada en español, toma el pedido completo (cantidades, adicionales, retiro o delivery) y se lo pasa a tu cocina por WhatsApp. Sin que nadie tenga que dejar la plancha.
+          </p>
+          <div class="hero-actions">
+            <a href="#" class="btn btn-primary btn-demo btn-hero-primary">Agendar demo</a>
+            <a href="#como-funciona" class="btn btn-secondary btn-hero-secondary">Ver cómo funciona</a>
+          </div>
+        </div>
+
+        <!-- Ilustración / Mockup de burbuja de WhatsApp en CSS -->
+        <div class="hero-visual fade-in-up delay-200">
+          <div class="phone-mockup">
+            <div class="phone-header">
+              <div class="phone-status-bar">
+                <span>12:30</span>
+                <div class="phone-status-icons">
+                  <!-- Icono señal celular -->
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M2 22h20V2z"/></svg>
+                  <!-- Icono batería -->
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17 5H3a2 2 0 00-2 2v10a2 2 0 002 2h14a2 2 0 002-2V7a2 2 0 00-2-2zM23 9v6h-2V9h2z"/></svg>
+                </div>
+              </div>
+              <div class="whatsapp-chat-header">
+                <!-- Avatar de la cocina -->
+                <div class="chat-avatar">🍳</div>
+                <div class="chat-info">
+                  <span class="chat-name">Cocina FONO 🛎️</span>
+                  <span class="chat-status">en línea</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="phone-body">
+              <div class="chat-date">HOY</div>
+              
+              <!-- Burbuja recibida (Estilo WhatsApp) -->
+              <div class="whatsapp-bubble">
+                <div class="bubble-header">
+                  <span class="bubble-tag">FONO Agente de Voz 🤖</span>
+                </div>
+                <div class="bubble-body">
+                  <p class="order-title">🛎️ <strong>Nuevo pedido #14</strong></p>
+                  <hr class="bubble-divider">
+                  <ul class="order-list">
+                    <li>🍔 <strong>2x Hamburguesa Doble Cheddar</strong>
+                      <span class="order-details">(Una sin cebolla, una con extra bacon)</span>
+                    </li>
+                    <li>🍟 <strong>1x Papas Fritas Grandes</strong></li>
+                    <li>🥤 <strong>1x Coca-Cola Light 1.5L</strong></li>
+                  </ul>
+                  <hr class="bubble-divider">
+                  <p class="order-meta">
+                    🛵 <strong>Tipo:</strong> Delivery<br>
+                    👤 <strong>Cliente:</strong> Manuel Rodriguez<br>
+                    📍 <strong>Dirección:</strong> Av. Rafael Núñez 4500, Cerro de las Rosas<br>
+                    📞 <strong>Tel:</strong> 351 678 4567
+                  </p>
+                  <hr class="bubble-divider">
+                  <p class="order-total">💵 <strong>Total a Cobrar:</strong> $27.500</p>
+                </div>
+                <div class="bubble-footer">
+                  <span class="bubble-time">12:31</span>
+                  <!-- Doble check azul -->
+                  <svg class="double-check" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M2 12L7 17L17 7M12 12L17 17L22 12" stroke="#34B7F1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3) EL PROBLEMA -->
+    <section class="problem-section" id="problema">
+      <div class="container">
+        <div class="section-header fade-in-up">
+          <span class="section-tag">El escenario actual</span>
+          <h2 class="section-title">En hora pico, el teléfono no para.</h2>
+          <p class="section-subtitle">
+            El que cocina no puede atender, y cada llamada perdida es un pedido perdido. Contratar a alguien solo para el teléfono no te cierra los números.
+          </p>
+        </div>
+
+        <div class="problem-grid">
+          <!-- Tarjeta 1: Llamadas perdidas -->
+          <div class="problem-card fade-in-up">
+            <div class="card-icon-wrapper red-tint">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM13 17H11V15H13V17ZM13 13H11V7H13V13Z" fill="#EF4444"/>
+              </svg>
+            </div>
+            <h3 class="card-title">Llamadas perdidas</h3>
+            <p class="card-description">
+              Sábado 21:30 hs, local lleno. El teléfono suena y suena pero nadie atiende porque están todos ocupados. Ese cliente que llamó no insiste: llama a la competencia. Plata que dejás ir.
+            </p>
+          </div>
+
+          <!-- Tarjeta 2: Pedidos mal tomados -->
+          <div class="problem-card fade-in-up delay-200">
+            <div class="card-icon-wrapper orange-tint">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M19 3H14.82C14.4 1.84 13.3 1 12 1C10.7 1 9.6 1.84 9.18 3H5C3.9 3 3 3.9 3 5V19C3 20.1 3.9 21 5 21H19C20.1 21 21 20.1 21 19V5C21 3.9 20.1 3.9 19 3ZM12 3C12.55 3 13 3.45 13 4C13 4.55 12.55 5 12 5C11.45 5 11 4.55 11 4C11 3.45 11.45 3 12 3ZM10 17L6 13L7.41 11.59L10 14.17L16.59 7.58L18 9L10 17Z" fill="#F59E0B"/>
+              </svg>
+            </div>
+            <h3 class="card-title">Pedidos mal tomados</h3>
+            <p class="card-description">
+              Tomar un pedido a las apuradas en un papelito borroneado termina mal: "iba sin cebolla", "pedí milanesa, no suprema". Resultado: quejas, clientes enojados y comida que va directo al tacho.
+            </p>
+          </div>
+
+          <!-- Tarjeta 3: Cocina interrumpida -->
+          <div class="problem-card fade-in-up delay-400">
+            <div class="card-icon-wrapper blue-tint">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM15.5 13.5L11 11V6H12.5V10.2L16.2 12.4L15.5 13.5Z" fill="#3B82F6"/>
+              </svg>
+            </div>
+            <h3 class="card-title">Cocina interrumpida</h3>
+            <p class="card-description">
+              Salir de la plancha caliente, lavarte las manos a las corridas para atender el teléfono, y volver a cocinar rompe el ritmo. Los pedidos se demoran y el equipo trabaja bajo un estrés innecesario.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4) CÓMO FUNCIONA -->
+    <section class="how-it-works-section" id="como-funciona">
+      <div class="container">
+        <div class="section-header fade-in-up">
+          <span class="section-tag">El proceso</span>
+          <h2 class="section-title">Así de simple.</h2>
+          <p class="section-subtitle">
+            FONO se integra a tu línea telefónica existente. No necesitás cambiar de número ni configurar equipos complejos.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <!-- Paso 1 -->
+          <div class="step-card fade-in-up">
+            <div class="step-number">1</div>
+            <div class="step-icon">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M20.01 15.38C18.78 15.38 17.59 15.18 16.48 14.82C16.13 14.7 15.74 14.79 15.47 15.06L13.9 17.03C11.07 15.68 8.42 13.13 7.01 10.2L8.96 8.54C9.23 8.26 9.31 7.87 9.2 7.52C8.83 6.41 8.64 5.22 8.64 3.99C8.64 3.45 8.19 3 7.65 3H4.19C3.65 3 3 3.24 3 3.99C3 13.28 10.73 21 20.01 21C20.72 21 21 20.37 21 19.82V16.37C21 15.83 20.55 15.38 20.01 15.38Z" fill="currentColor"/>
+                <path d="M15 3H19C19.55 3 20 3.45 20 4C20 4.55 19.55 5 19 5H15C14.45 5 14 4.55 14 4C14 3.45 14.45 3 15 3Z" fill="currentColor"/>
+                <path d="M13.43 7.43C13.82 7.04 14.45 7.04 14.84 7.43L16.26 8.85C16.65 9.24 16.65 9.87 16.26 10.26C15.87 10.65 15.24 10.65 14.85 10.26L13.43 8.84C13.04 8.45 13.04 7.82 13.43 7.43Z" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="step-title">Suena el teléfono</h3>
+            <p class="step-description">
+              FONO atiende al instante, en el primer ring. Soporta múltiples llamadas simultáneas, por lo que tus clientes jamás van a escuchar el tono de ocupado.
+            </p>
+          </div>
+
+          <!-- Paso 2 -->
+          <div class="step-card fade-in-up delay-200">
+            <div class="step-number">2</div>
+            <div class="step-icon">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M20 2H4C2.9 2 2 2.9 2 4V22L6 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2ZM18 14H6V12H18V14ZM18 10H6V8H18V10Z" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="step-title">Toma el pedido</h3>
+            <p class="step-description">
+              Habla y entiende el español rioplatense a la perfección. Escucha el pedido en lenguaje natural y anota todo: cantidades, gustos, agregados y datos de envío.
+            </p>
+          </div>
+
+          <!-- Paso 3 -->
+          <div class="step-card fade-in-up delay-400">
+            <div class="step-number">3</div>
+            <div class="step-icon">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM10 17L5 12L6.41 10.59L10 14.17L17.59 6.58L19 8L10 17Z" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="step-title">Lo confirma</h3>
+            <p class="step-description">
+              Para evitar errores humanos, la agente le repite al cliente el pedido detallado uno por uno junto con el costo total. Una vez que el cliente le da el ok, cierra la orden.
+            </p>
+          </div>
+
+          <!-- Paso 4 -->
+          <div class="step-card fade-in-up delay-600">
+            <div class="step-number">4</div>
+            <div class="step-icon">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M2.01 21L23 12L2.01 3L2 10L17 12L2 14L2.01 21Z" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="step-title">Lo manda a la cocina</h3>
+            <p class="step-description">
+              Al segundo de confirmar, el pedido te llega estructurado al WhatsApp del local. Trae los platos detallados, aclaraciones, nombre del cliente y dirección. ¡Listo para marchar!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5) BENEFICIOS -->
+    <section class="benefits-section" id="beneficios">
+      <div class="container">
+        <div class="section-header fade-in-up">
+          <span class="section-tag">Ventajas</span>
+          <h2 class="section-title">Por qué elegir FONO</h2>
+          <p class="section-subtitle">
+            Creamos tecnología pensada para la realidad del gastronómico argentino: ágil, confiable y que va directo al grano.
+          </p>
+        </div>
+
+        <div class="benefits-grid">
+          <!-- Beneficio 1 -->
+          <div class="benefit-card fade-in-up">
+            <div class="benefit-icon">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM16.5 16.5H7.5V7.5H16.5V16.5Z" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="benefit-title">No perdés ni una llamada</h3>
+            <p class="benefit-description">
+              FONO atiende todas las llamadas entrantes en simultáneo. Si te llaman 5 clientes a la vez en hora pico, los 5 son atendidos al toque.
+            </p>
+          </div>
+
+          <!-- Beneficio 2 -->
+          <div class="benefit-card fade-in-up">
+            <div class="benefit-icon">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2"/>
+                <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="benefit-title">Atiende 24/7</h3>
+            <p class="benefit-description">
+              No se cansa, no se enferma, no llega tarde ni falta. Está lista para tomar pedidos los fines de semana a la noche o feriados sin interrupción.
+            </p>
+          </div>
+
+          <!-- Beneficio 3 -->
+          <div class="benefit-card fade-in-up">
+            <div class="benefit-icon">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M9 16.17L4.83 12L3.41 13.41L9 19L21 7L19.59 5.59L9 16.17Z" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="benefit-title">Pedidos sin errores</h3>
+            <p class="benefit-description">
+              La agente valida y repite cada plato, modificación ("sin salsa") y total antes de confirmar. Reducís devoluciones y quejas al mínimo histórico.
+            </p>
+          </div>
+
+          <!-- Beneficio 4 -->
+          <div class="benefit-card fade-in-up">
+            <div class="benefit-icon">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M12 21.35L10.55 20.03C5.4 15.36 2 12.28 2 8.5C2 5.42 4.42 3 7.5 3C9.24 3 10.91 3.81 12 5.09C13.09 3.81 14.76 3 17.5 3C20.58 3 23 5.42 23 8.5C23 12.28 19.6 15.36 14.45 20.04L12 21.35Z" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="benefit-title">Suena natural y amigable</h3>
+            <p class="benefit-description">
+              Usa acento argentino rioplatense, trato sumamente educado y modismos locales. Entiende de corrido las variaciones de nuestro menú ("lomo completo", "con fritas").
+            </p>
+          </div>
+
+          <!-- Beneficio 5 -->
+          <div class="benefit-card fade-in-up">
+            <div class="benefit-icon">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M4 10.5V20H20V10.5L12 5.5L4 10.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M9 14H15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="benefit-title">Tu cocina, ordenada</h3>
+            <p class="benefit-description">
+              Basta de lidiar con audios interminables o papeles mojados en la cocina. El WhatsApp te llega bien redactado, listo para que el cocinero lo lea de un vistazo.
+            </p>
+          </div>
+
+          <!-- Beneficio 6 -->
+          <div class="benefit-card fade-in-up">
+            <div class="benefit-icon">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M11.8 10.9c-2.27-.59-3-1.2-3-2.15 0-1.09 1.01-1.85 2.7-1.85 1.78 0 2.44.85 2.5 2.1h2.21c-.07-1.72-1.12-3.3-3.21-3.81V3h-3v2.16c-1.94.42-3.5 1.68-3.5 3.61 0 2.31 1.91 3.46 4.7 4.13 2.5.6 3 1.48 3 2.41 0 1.21-1.04 1.93-2.83 1.93-1.93 0-2.68-.9-2.77-2.1H6.1c.1 1.96 1.62 3.28 3.4 3.72V21h3v-2.15c2.07-.39 3.6-1.64 3.6-3.61 0-2.5-1.9-3.48-4.3-3.84z" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="benefit-title">Más barato que una persona</h3>
+            <p class="benefit-description">
+              Contratar a alguien exclusivamente para atender llamadas no es rentable para un local chico. FONO te cuesta una ínfima parte de un sueldo básico.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6) CTA INTERMEDIO -->
+    <section class="cta-banner">
+      <div class="cta-banner-container container">
+        <h2 class="cta-banner-title fade-in-up">¿Querés que tu teléfono empiece a facturar solo?</h2>
+        <p class="cta-banner-text fade-in-up delay-200">Probá FONO hoy en tu restaurante y notá la diferencia en el primer fin de semana.</p>
+        <div class="fade-in-up delay-400">
+          <a href="#" class="btn btn-white btn-demo">Agendar demo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7) CONTACTO -->
+    <section class="contact-section" id="contacto">
+      <div class="container">
+        <div class="section-header fade-in-up">
+          <span class="section-tag">¿Hablamos?</span>
+          <h2 class="section-title">Coordinemos una demo</h2>
+          <p class="section-subtitle">
+            Dejanos tus datos o escribinos directamente. Te mostramos cómo funciona la agente simulando una llamada real a tu local.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Tarjeta de Email -->
+          <a href="mailto:patriciocarena.fin@gmail.com?subject=Quiero%20agendar%20una%20demo%20de%20FONO&body=Hola!%20Soy%20___%20del%20restaurante%20___.%20Me%20gustaría%20coordinar%20una%20demo%20de%20FONO.%20Mi%20teléfono%20es%20___." class="contact-card fade-in-up">
+            <div class="contact-card-icon mail-bg">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M20 4H4C2.9 4 2.01 4.9 2.01 6L2 18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z" fill="currentColor"/>
+              </svg>
+            </div>
+            <div class="contact-card-content">
+              <h3 class="contact-card-title">Envianos un mail</h3>
+              <p class="contact-card-value">patriciocarena.fin@gmail.com</p>
+              <span class="contact-card-link">Hacer clic para escribir ↗</span>
+            </div>
+          </a>
+
+          <!-- Tarjeta de WhatsApp -->
+          <a href="https://wa.me/5493516184593?text=Hola!%20Quiero%20agendar%20una%20demo%20de%20FONO" target="_blank" rel="noopener" class="contact-card fade-in-up delay-200">
+            <div class="contact-card-icon whatsapp-bg">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M12.004 2C6.48 2 2.004 6.477 2.004 12c0 1.767.46 3.427 1.265 4.887l-1.27 4.636 4.757-1.248C8.169 21.11 9.988 22 12.004 22c5.523 0 10-4.477 10-10s-4.477-10-10-10zm5.726 13.918c-.244.69-1.233 1.25-1.72 1.293-.473.04-1.037.067-3.187-.822-2.753-1.137-4.526-3.93-4.664-4.114-.137-.184-1.12-1.488-1.12-2.838v-.004c0-1.22.61-1.84.853-2.09.243-.25.535-.32.71-.32h.536c.17 0 .397-.008.577.417.185.437.643 1.57.7 1.687.057.117.094.254.017.41-.077.155-.116.252-.232.388-.117.135-.246.3-.35.404-.117.116-.24.242-.103.477.137.234.61 1.008 1.31 1.63.9.8 1.657 1.05 1.89 1.168.232.117.37.1.507-.056.136-.156.6-1.01.696-1.144.095-.133.19-.112.32-.064.13.048.823.388 1.666.804.843.417.896.488.943.57.047.084-.004.814-.247 1.505z" fill="currentColor"/>
+              </svg>
+            </div>
+            <div class="contact-card-content">
+              <h3 class="contact-card-title">Chateá por WhatsApp</h3>
+              <p class="contact-card-value">+54 9 351 618-4593</p>
+              <span class="contact-card-link">Iniciar chat por WhatsApp ↗</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="contact-cta-wrapper fade-in-up delay-400">
+          <p class="contact-cta-note">¿Preferís coordinar directo por mail con un formulario pre-armado?</p>
+          <a href="#" class="btn btn-primary btn-demo">Agendar demo por Email</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8) FOOTER -->
+  <footer class="footer">
+    <div class="footer-container container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <div class="logo logo-white">
+            <svg class="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M6.62 10.79C8.06 13.62 10.38 15.94 13.21 17.38L15.41 15.18C15.69 14.9 16.08 14.82 16.43 14.93C17.55 15.3 18.75 15.5 20 15.5C20.55 15.5 21 15.95 21 16.5V20C21 20.55 20.55 21 20 21C10.61 21 3 13.39 3 4C3 3.45 3.45 3 4 3H7.5C8.05 3 8.5 3.45 8.5 4C8.5 5.25 8.7 6.45 9.07 7.57C9.18 7.92 9.1 8.31 8.82 8.59L6.62 10.79Z" fill="currentColor"/>
+              <path d="M15 4.5C16.8 5.4 18.2 6.8 19.1 8.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M17.5 2C19.8 3.5 21.7 5.4 23.2 7.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <span class="logo-text">FONO</span>
+          </div>
+          <p class="footer-tagline">El teléfono de tu restaurante, resuelto.</p>
+        </div>
+
+        <div class="footer-links">
+          <h4 class="footer-title">Navegación</h4>
+          <ul>
+            <li><a href="#como-funciona">Cómo funciona</a></li>
+            <li><a href="#beneficios">Beneficios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4 class="footer-title">Contacto directo</h4>
+          <ul>
+            <li>
+              <a href="mailto:patriciocarena.fin@gmail.com?subject=Quiero%20agendar%20una%20demo%20de%20FONO" class="footer-contact-link">
+                patriciocarena.fin@gmail.com
+              </a>
+            </li>
+            <li>
+              <a href="https://wa.me/5493516184593?text=Hola!%20Quiero%20agendar%20una%20demo%20de%20FONO" target="_blank" rel="noopener" class="footer-contact-link">
+                +54 9 351 618-4593
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 FONO. Todos los derechos reservados. Hecho con ❤️ en Argentina.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
